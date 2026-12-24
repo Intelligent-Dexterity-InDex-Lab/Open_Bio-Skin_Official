@@ -10,7 +10,7 @@ This document will help you to know how to make your own Bio-Skin tactile sensor
 
 ## About the open source
 
-Hardware of Bio-Skin will be open sourced under the Creative Commons Attribution-NonCommercial 4.0 International License, which means it's open for personal NonCommercial usage only.
+The Bio-Skin hardware designs are open source under the CERN Open Hardware Licence v2.0 - Strongly Reciprocal (CERN-OHL-S 2.0), and the software is open source under the GNU Affero General Public License v3.0 (AGPLv3). See [License](#license) below for details.
 
 Hardware parts include all molds, materials list and code for Esp32. Without software in PC, you can still get the sensor raw data by following this tutorial: https://youtu.be/GShOp8S6hr8
 
@@ -31,8 +31,8 @@ This project is released under a split licensing model to ensure both the hardwa
 
 | Component | License | Copyleft Strength | Full Text |
 | :--- | :--- | :--- | :--- |
-| **Hardware Designs** (Schematics, PCB, CAD files) | **CERN Open Hardware Licence v2.0 - Strongly Reciprocal (CERN-OHL-S 2.0)** | Strong | [LICENSE-HARDWARE](./LICENSE-HARDWARE) |
-| **Software** (Firmware, Control Code) | **GNU Affero General Public License v3.0 (AGPLv3)** | Strong (Network Usage) | [LICENSE-SOFTWARE](./LICENSE-SOFTWARE) |
+| **Hardware Designs** (Schematics, PCB, CAD files) | **CERN Open Hardware Licence v2.0 - Strongly Reciprocal (CERN-OHL-S 2.0)** | Strong | [LICENSE_HARDWARE](./LICENSE_HARDWARE) |
+| **Software** (Firmware, Control Code) | **GNU Affero General Public License v3.0 (AGPLv3)** | Strong (Network Usage) | [LICENSE_SOFTWARE](./LICENSE_SOFTWARE) |
 
 **CERN-OHL-S 2.0:** Requires that any modifications to the hardware design files must also be shared under the same license.
 
