@@ -3,7 +3,7 @@
 
 Nice to see you here!
 
-This document will help you to know how to make your own Bio-Skin tactile sensor. If you still don't know what is Bio-Skin, please check our project homepage for more detail: https://williamalexanda.github.io/Bio-Skin/
+This document will help you to know how to make your own Bio-Skin tactile sensor. If you still don't know what is Bio-Skin, please check our project homepage for more detail: https://bioskin.lingfengtao.com
 
 
 
@@ -14,7 +14,7 @@ The Bio-Skin hardware designs are open source under the CERN Open Hardware Licen
 
 Hardware parts include all molds, materials list and code for Esp32. Without software in PC, you can still get the sensor raw data by following this tutorial: https://youtu.be/GShOp8S6hr8
 
-If you want the software which includes super-resolution or GUI or have any other questions, please send a email(haoran.guo@okstate.edu) to get more information.
+If you want the software which includes super-resolution or GUI or have any other questions, please send an email (ltao2@kennesaw.edu) to get more information.
 
 中文制作教程：https://www.bilibili.com/video/BV1KD8Tz4ERr/
 ## Open Source List
